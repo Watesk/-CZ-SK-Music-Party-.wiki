@@ -1,20 +1,29 @@
- Music Party bolo vitvorené pre CZ/SK komunitu na počúvanie hudby
+ Music Party bolo vitvorené pre CZ/SK komunitu Na počúvanie hudby 
+  
+
                                        
 **RCS**  
-Máme aj vlastné RCS pozadie 
-Vytvorené vo Photoshope
-Robil ho WaTe_sk
+Máme vlastné RCS pozadie 
+čo je RCS RCS je vlastne nastavenie do Plug.dj to znamená že skoro všetky skupiny majú vlastne pozadie nato aby si to videl potrebuješ rcs ako ho získať pojďeťe na tento web [RCS](https://rcs.radiant.dj/) dáte instal :)
 
 
 
-Pravidla 
-1. žiadne nadavky
-2. Nerobiť si reklamu
-3. Nepuštat filmy len songy
-4. žiadny metal alebo rock a tvrdá hudba
-5. viac ako 5 meh mate skip songu 
-6. a-team ma vždy pravdu                                        
- 
+**SKIPOVANIE SONGOV**
+
+Ako funguje unás skipovanie songov 
+Keď vo roomke je admin alebo manažér tak ludia môžu hlasovať keď sa song nepáči minimalne 5 ludom
+Keď bude pesnička metal alebo rock alebo tvrdá hudba dáme hneď skip.
+Ak bude song dlhší ako 5 min tak dáme čieš hneď skip.
+👍 💯 
 
 
 
+
+🥇 Pravidla 🥇
+
+1. Nerobiť si žiadnu reklamu
+2. Nepúštať žiadne filmy
+3. Nespamovať
+4. Nenadávať vo chatu 
+5. A-team ma vždy pravdu
+6. Nepítať o žiadnu rolu
